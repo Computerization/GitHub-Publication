@@ -10,6 +10,8 @@
 - **双语同步 / Keep both languages aligned** — 中英文介绍简短，信息一致。 Keep the Chinese and English versions concise and consistent.
 - **发布范围清晰 / Publish only what belongs** — 检查文件、提交历史和发行附件，将内部开发材料留在本地。 Review files, Git history, and release assets, and keep internal development material local.
 
+- **直接完成已授权的发布 / Complete authorized releases** — 收到明确的发布指令后，完成校验、推送和正式发布，并验证远端下载。 An explicit release request authorizes the full GitHub release workflow for the project, including artifact verification.
+
 ## 安装与使用 / Install and use
 
 在 Codex 中使用 `$skill-installer`，从本仓库安装 `skills/github-publication`。安装后用 `$github-publication` 调用。
